@@ -47,8 +47,10 @@ class CmisDocumentJson extends Url {
   /**
    * {@inheritdoc}
    */
-  public function __construct(array $configuration, $plugin_id, $plugin_definition, MigrationInterface $migration) {
-    parent::__construct($configuration, $plugin_id, $plugin_definition, $migration);
+  public function __construct(array $configuration, $plugin_id, $plugin_definition, MigrationInterface $migration, ...$args) {
+    // $args forwards the extra services injected by Url::create() (e.g. the
+    // data parser plugin manager in migrate_plus 6.0.2+).
+    parent::__construct($configuration, $plugin_id, $plugin_definition, $migration, ...$args);
 
     $this->host = $configuration['host'];
     $this->user = $configuration['user'];
