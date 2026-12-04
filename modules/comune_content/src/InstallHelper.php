@@ -11,8 +11,8 @@ use Drupal\Core\File\FileSystemInterface;
 use Drupal\Core\State\StateInterface;
 use Symfony\Component\DependencyInjection\ContainerInterface;
 use GuzzleHttp\ClientInterface;
-use Guzzle\Exception\TransferException;
-use Guzzle\Exception\RequestException;
+use GuzzleHttp\Exception\GuzzleException;
+use Drupal\Core\Utility\Error;
 
 /**
  * Defines a helper class for importing default content.
@@ -180,8 +180,9 @@ class InstallHelper implements ContainerInjectionInterface {
     try {
       $request = $this->httpClient->get($url);
     }
-    catch (TransferException $e) {
-      Error::logException('comune_content', $e->getMessage());
+    catch (GuzzleException $e) {
+      Error::logException(\Drupal::logger('comune_content'), $e);
+      return [];
     }
 
     if ($request->getStatusCode() != 200) {
