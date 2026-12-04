@@ -25,15 +25,21 @@
     "composer/installers": "^2.0",
     "cweagans/composer-patches": "^1.6.0",
     "drupal/cer": "^5.0@beta",
+    "drupal/crop": "^2.4",
+    "drupal/entity_reference_revisions": "^1.12",
+    "drupal/jquery_ui": "^1.8",
+    "drupal/jquery_ui_draggable": "^2.1",
     "drupal/linkit": "^7.0",
+    "drupal/migrate_drupal_d8": "^1.4",
     "drupal/rabbit_hole": "^1.0@beta",
     "drupal/simple_sitemap": "^4.1",
     "drupal/statistics": "^1.0",
-    "municipes/silfi_triplette": "^2.0@alpha",
-    "municipes/privatum_documentum": "^2.0@alpha",
+    "drupal/symfony_mailer": "^1.6",
+    "municipes-fs/scaenographia": "^1.0",
     "municipes/libellus": "^2.0@alpha",
     "municipes/nuntium": "^2.0@alpha",
-    "municipes-fs/scaenographia": "^1.0"
+    "municipes/privatum_documentum": "^2.0@alpha",
+    "municipes/silfi_triplette": "^2.0@alpha"
   },
   "support": {
     "docs": "https://drupal.org/project/comune_profile"
