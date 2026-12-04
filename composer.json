@@ -35,10 +35,10 @@
     "drupal/simple_sitemap": "^4.1",
     "drupal/statistics": "^1.0",
     "drupal/symfony_mailer": "^1.6",
-    "municipes-fs/scaenographia": "^1.0",
     "municipes/libellus": "^2.0@alpha",
     "municipes/nuntium": "^2.0@alpha",
     "municipes/privatum_documentum": "^2.0@alpha",
+    "municipes/scaenographia": "^1.1@alpha",
     "municipes/silfi_triplette": "^2.0@alpha"
   },
   "support": {
